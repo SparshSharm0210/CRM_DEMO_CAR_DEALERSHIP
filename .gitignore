@@ -23,5 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 
-# Vercel
+# Vercel & CLI binaries
 .vercel
+gh.zip
+bin/
+gh_bin/
